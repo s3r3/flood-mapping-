@@ -1,0 +1,38 @@
+flowchart LR
+  P(["Pengguna"])
+
+  subgraph S["SIBanjirSat"]
+    direction TB
+    U1["Memilih wilayah"]
+    U2["Melihat layer raster dan peta"]
+    U3["Memfilter patch (kelas / ID / ΔVV)"]
+    U4["Detail patch & swipe before/after"]
+    U5["Menghitung statistik area"]
+    U6["Membandingkan antarwilayah"]
+    U7["Mengekspor CSV / GeoJSON"]
+    U8["Mencetak ringkasan"]
+    U9["Membagikan tautan tampilan"]
+    U10["Menghitung ulang statistik"]
+  end
+
+  N["Tanpa autentikasi (read-only)"]
+
+  P --- U1
+  P --- U2
+  P --- U3
+  P --- U4
+  P --- U5
+  P --- U6
+  P --- U7
+  P --- U8
+  P --- U9
+  P --- U10
+
+  S -.- N
+
+  classDef actor fill:#1f2937,stroke:#111827,color:#fff,font-weight:bold
+  classDef uc fill:#f8fafc,stroke:#526276,color:#0f172a
+  classDef note fill:#fff7ed,stroke:#c2410c,color:#7c2d12
+  class P actor
+  class U1,U2,U3,U4,U5,U6,U7,U8,U9,U10 uc
+  class N note

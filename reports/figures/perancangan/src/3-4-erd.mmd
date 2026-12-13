@@ -1,0 +1,33 @@
+erDiagram
+  REGION ||--o{ PATCH : memiliki
+  REGION ||--o{ MAP_LAYER : menyediakan
+  PATCH ||--o{ PATCH_IMAGE : memiliki
+
+  REGION {
+    string id PK
+    string label
+    string province
+    int patch_count
+  }
+
+  PATCH {
+    string image_id PK
+    string region_id FK
+    string flood_status
+    float darkening_db
+    float new_flood_frac
+  }
+
+  MAP_LAYER {
+    string id PK
+    string region_id FK
+    string label
+    string url
+    float opacity
+  }
+
+  PATCH_IMAGE {
+    string patch_id FK
+    string kind
+    string url
+  }

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="420" viewBox="0 0 1500 420">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M68 110 L292 110 C296.418 110 300 113.582 300 118 L300 212 C300 216.418 296.418 220 292 220 L68 220 C63.582 220 60 216.418 60 212 L60 118 C60 113.582 63.582 110 68 110 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 72 140.52)" x="108" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="108" y="12.995">Akuisisi citra</tspan><tspan x="108" y="29.795">(Copernicus Data Space)</tspan></text>
+    <text transform="matrix(1 0 0 1 72 244.74)" x="0" y="10.21" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="11" fill="#6b7280"><tspan x="0" y="10.21">data/processed/*.tif</tspan></text>
+    <line x1="300" y1="165" x2="329" y2="165" fill="none" stroke="#374151" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="329,165 314.15,173.574 314.15,156.426" fill="#374151"/>
+    <path d="M341 110 L565 110 C569.418 110 573 113.582 573 118 L573 212 C573 216.418 569.418 220 565 220 L341 220 C336.582 220 333 216.418 333 212 L333 118 C333 113.582 336.582 110 341 110 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 345 140.52)" x="108" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="108" y="12.995">Praproses: DN² → dB,</tspan><tspan x="108" y="29.795">georeferensi WGS84</tspan></text>
+    <text transform="matrix(1 0 0 1 345 244.74)" x="0" y="10.21" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="11" fill="#6b7280"><tspan x="0" y="10.21">raster VV/VH (dB)</tspan></text>
+    <line x1="573" y1="165" x2="602" y2="165" fill="none" stroke="#374151" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="602,165 587.15,173.574 587.15,156.426" fill="#374151"/>
+    <path d="M614 110 L838 110 C842.418 110 846 113.582 846 118 L846 212 C846 216.418 842.418 220 838 220 L614 220 C609.582 220 606 216.418 606 212 L606 118 C606 113.582 609.582 110 614 110 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 618 140.52)" x="108" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="108" y="12.995">Pemotongan patch</tspan><tspan x="108" y="29.795">256×256 piksel</tspan></text>
+    <text transform="matrix(1 0 0 1 618 244.74)" x="0" y="10.21" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="11" fill="#6b7280"><tspan x="0" y="10.21">data/patches/</tspan></text>
+    <line x1="846" y1="165" x2="875" y2="165" fill="none" stroke="#374151" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="875,165 860.15,173.574 860.15,156.426" fill="#374151"/>
+    <path d="M887 110 L1111 110 C1115.418 110 1119 113.582 1119 118 L1119 212 C1119 216.418 1115.418 220 1111 220 L887 220 C882.582 220 879 216.418 879 212 L879 118 C879 113.582 882.582 110 887 110 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 891 140.52)" x="108" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="108" y="12.995">Pelabelan semi-otomatis</tspan><tspan x="108" y="29.795">(ΔVV &gt; 3 dB)</tspan></text>
+    <text transform="matrix(1 0 0 1 891 244.74)" x="0" y="10.21" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="11" fill="#6b7280"><tspan x="0" y="10.21">manifest.csv</tspan></text>
+    <line x1="1119" y1="165" x2="1148" y2="165" fill="none" stroke="#374151" stroke-width="2" stroke-miterlimit="10"/>
+    <polygon points="1148,165 1133.15,173.574 1133.15,156.426" fill="#374151"/>
+    <path d="M1160 110 L1384 110 C1388.418 110 1392 113.582 1392 118 L1392 212 C1392 216.418 1388.418 220 1384 220 L1160 220 C1155.582 220 1152 216.418 1152 212 L1152 118 C1152 113.582 1155.582 110 1160 110 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 1164 140.52)" x="108" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="108" y="12.995">Pembagian data</tspan><tspan x="108" y="29.795">latih / uji (bebas kebocoran)</tspan></text>
+    <text transform="matrix(1 0 0 1 1164 244.74)" x="0" y="10.21" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="11" fill="#6b7280"><tspan x="0" y="10.21">split_manifest.csv</tspan></text>
+    <text transform="matrix(1 0 0 1 72 40.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">Alur metodologi penelitian — satu arah, tiap tahap menulis berkas keluaran yang menjadi masukan tahap berikutnya.</tspan></text>
+  </g>
+</svg>

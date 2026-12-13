@@ -1,0 +1,53 @@
+classDiagram
+  direction LR
+
+  class Region {
+    +string id
+    +string label
+    +string province
+    +number patch_count
+  }
+
+  class Patch {
+    +string image_id
+    +string region_id
+    +string flood_status
+    +number darkening_db
+    +number water_threshold_db
+    +number new_flood_frac
+    +number longitude
+    +number latitude
+  }
+
+  class MapLayer {
+    +string id
+    +string region_id
+    +string label
+    +string url
+    +number opacity
+  }
+
+  class Summary {
+    +number total
+    +object classes
+    +object mean_darkening_db
+  }
+
+  class ApiClient {
+    +listRegions() Region[]
+    +getSummary(region) Summary
+    +getLayers(region) MapLayer[]
+    +getPatches(region, filters) Patch[]
+    +getPatch(image_id) Patch
+    +compare(regions) Summary[]
+    +exportUrl(region, format) string
+  }
+
+  ApiClient ..> Region : menghasilkan
+  ApiClient ..> Patch : menghasilkan
+  ApiClient ..> MapLayer : menghasilkan
+  ApiClient ..> Summary : menghasilkan
+  Region "1" --> "0..*" Patch : memiliki
+  Region "1" --> "0..*" MapLayer : menyediakan
+
+  note for ApiClient "Implementasi: src/api.ts<br/>Endpoint /api/* pada FastAPI"

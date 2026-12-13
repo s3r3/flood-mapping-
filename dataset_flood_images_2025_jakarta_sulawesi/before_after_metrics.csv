@@ -1,0 +1,101 @@
+image_id,province,flood_status,pre_finite,water_threshold_db,vv_before_med,vv_after_med,darkening_db,land_frac,permanent_water_frac,new_flood_frac,drained_frac,nodata_frac,new_flood_px
+jakarta_16384_22528,Jakarta,flooded,1.0,35.0,35.6,29.85,5.75,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_03072_06144,South Sulawesi,flooded,1.0,35.0,38.18,32.49,5.69,0.0489,0.0052,0.9459,0.0,0.0,15498
+southsulawesi_00512_00512,South Sulawesi,flooded,1.0,35.0,48.31,39.62,8.69,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_05632_03072,South Sulawesi,flooded,1.0,35.0,41.47,34.43,7.04,0.03,0.0,0.97,0.0,0.0,15893
+southsulawesi_01536_03584,South Sulawesi,flooded,1.0,35.0,47.08,37.86,9.22,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_01024,South Sulawesi,flooded,1.0,35.0,47.81,39.06,8.76,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_15360_02560,Jakarta,flooded,1.0,35.0,39.96,33.83,6.14,0.0484,0.0,0.9516,0.0,0.0,15591
+jakarta_15360_19456,Jakarta,flooded,1.0,35.0,35.56,29.68,5.88,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_15360_18432,Jakarta,flooded,1.0,35.0,35.89,31.14,4.75,0.0,0.0369,0.9631,0.0,0.0,15779
+jakarta_13824_16384,Jakarta,flooded,1.0,35.0,37.24,32.55,4.69,0.0,0.0444,0.9556,0.0,0.0,15657
+southsulawesi_00512_01536,South Sulawesi,flooded,1.0,35.0,47.16,38.38,8.78,0.0009,0.0,0.9991,0.0,0.0,16370
+southsulawesi_01536_03072,South Sulawesi,flooded,1.0,35.0,46.94,38.08,8.87,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_17920_22016,Jakarta,flooded,1.0,35.0,35.05,29.8,5.25,0.0,0.0029,0.9971,0.0,0.0,16337
+jakarta_17920_21504,Jakarta,flooded,1.0,35.0,35.16,29.48,5.67,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_08192_01024,South Sulawesi,flooded,1.0,35.0,42.62,32.81,9.81,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_15872_19968,Jakarta,flooded,1.0,35.0,35.02,30.1,4.92,0.0,0.0238,0.9762,0.0,0.0,15994
+southsulawesi_06656_01024,South Sulawesi,flooded,1.0,35.0,42.4,36.36,6.04,0.0045,0.0,0.9955,0.0,0.0,16311
+southsulawesi_00512_02048,South Sulawesi,flooded,1.0,35.0,47.28,36.28,11.0,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_01536_02560,South Sulawesi,flooded,1.0,35.0,48.8,37.97,10.83,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_02560,South Sulawesi,flooded,1.0,35.0,47.23,35.77,11.46,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_03072,South Sulawesi,flooded,1.0,35.0,48.52,32.16,16.36,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_08192_01536,South Sulawesi,flooded,1.0,35.0,42.25,33.09,9.17,0.0017,0.0,0.9976,0.0007,0.0,16344
+southsulawesi_02048_01536,South Sulawesi,flooded,1.0,35.0,46.84,37.88,8.96,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_01024_01536,South Sulawesi,flooded,1.0,35.0,47.54,37.28,10.26,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_17920_22528,Jakarta,flooded,1.0,35.0,35.49,29.71,5.78,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_01536_04608,South Sulawesi,flooded,1.0,35.0,46.68,34.84,11.84,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_15360_22528,Jakarta,flooded,1.0,35.0,36.02,30.66,5.36,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_03584,South Sulawesi,flooded,1.0,35.0,47.82,32.28,15.54,0.0,0.0,1.0,0.0,0.0,16384
+jakarta_17408_22016,Jakarta,flooded,1.0,35.0,35.15,29.6,5.55,0.0,0.001,0.999,0.0,0.0,16368
+southsulawesi_04608_05120,South Sulawesi,flooded,1.0,35.0,40.3,34.83,5.46,0.0238,0.0,0.9762,0.0,0.0,15994
+southsulawesi_01536_04096,South Sulawesi,flooded,1.0,35.0,47.64,33.51,14.13,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_11264_00512,South Sulawesi,flooded,1.0,35.0,41.97,33.45,8.51,0.0773,0.0,0.9227,0.0,0.0,15118
+jakarta_15360_19968,Jakarta,flooded,1.0,35.0,35.36,30.5,4.87,0.0,0.0078,0.9922,0.0,0.0,16257
+southsulawesi_00512_04096,South Sulawesi,flooded,1.0,35.0,47.84,38.82,9.02,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_04608,South Sulawesi,flooded,1.0,35.0,47.34,37.94,9.41,0.0027,0.0,0.9973,0.0,0.0,16339
+jakarta_11264_17408,Jakarta,flooded,1.0,35.0,37.77,30.54,7.23,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_02560_06144,South Sulawesi,flooded,1.0,35.0,38.21,31.29,6.92,0.0091,0.0027,0.9882,0.0,0.0,16190
+southsulawesi_05120_05120,South Sulawesi,flooded,1.0,35.0,40.39,32.8,7.6,0.0031,0.0,0.9965,0.0005,0.0,16326
+southsulawesi_00512_05120,South Sulawesi,flooded,1.0,35.0,47.97,36.87,11.09,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_00512_05632,South Sulawesi,flooded,1.0,35.0,46.47,37.31,9.15,0.0,0.0,1.0,0.0,0.0,16384
+southsulawesi_01536_05120,South Sulawesi,partially_flooded,1.0,35.0,44.67,37.18,7.49,0.28,0.0009,0.7191,0.0,0.0,11782
+jakarta_11776_15360,Jakarta,partially_flooded,1.0,35.0,38.14,34.72,3.42,0.1399,0.1159,0.7442,0.0,0.0,12193
+jakarta_09216_22016,Jakarta,partially_flooded,1.0,35.0,33.45,31.03,2.42,0.0,0.8184,0.1816,0.0,0.0,2975
+southsulawesi_06144_03584,South Sulawesi,partially_flooded,1.0,35.0,40.67,36.52,4.16,0.1355,0.0,0.8645,0.0,0.0,14164
+jakarta_12288_21504,Jakarta,partially_flooded,1.0,35.0,35.0,31.89,3.11,0.0,0.4197,0.5803,0.0,0.0,9507
+jakarta_17408_17408,Jakarta,partially_flooded,1.0,35.0,36.56,32.56,4.0,0.0002,0.1443,0.8554,0.0,0.0,14015
+jakarta_13312_14336,Jakarta,partially_flooded,1.0,35.0,37.56,34.64,2.92,0.2115,0.3169,0.4716,0.0,0.0,7726
+jakarta_14336_19968,Jakarta,partially_flooded,1.0,35.0,35.17,31.24,3.92,0.0,0.1426,0.8574,0.0,0.0,14048
+southsulawesi_05632_04096,South Sulawesi,partially_flooded,1.0,35.0,40.48,37.04,3.44,0.3149,0.0,0.6849,0.0001,0.0,11222
+jakarta_14336_23552,Jakarta,partially_flooded,1.0,35.0,34.49,31.41,3.08,0.0,0.4629,0.5371,0.0,0.0,8800
+jakarta_16896_17920,Jakarta,partially_flooded,1.0,35.0,35.81,31.61,4.2,0.0,0.0447,0.9553,0.0,0.0,15652
+jakarta_11776_18432,Jakarta,partially_flooded,1.0,35.0,35.94,31.74,4.2,0.0,0.1033,0.8967,0.0,0.0,14691
+jakarta_15360_13824,Jakarta,partially_flooded,1.0,35.0,36.95,33.98,2.98,0.0228,0.49,0.4872,0.0,0.0,7982
+jakarta_12288_19968,Jakarta,partially_flooded,1.0,35.0,35.62,32.05,3.57,0.0,0.1442,0.8558,0.0,0.0,14022
+jakarta_15360_14848,Jakarta,partially_flooded,1.0,35.0,37.61,33.93,3.68,0.0126,0.1565,0.8309,0.0,0.0,13613
+southsulawesi_03584_07680,South Sulawesi,partially_flooded,1.0,35.0,38.23,34.26,3.97,0.3388,0.0052,0.6559,0.0,0.0,10747
+jakarta_01024_19456,Jakarta,partially_flooded,1.0,35.0,35.09,30.66,4.43,0.001,0.249,0.75,0.0,0.0,12288
+jakarta_16896_16896,Jakarta,partially_flooded,1.0,35.0,36.72,33.2,3.52,0.0,0.2079,0.7921,0.0,0.0,12978
+southsulawesi_09728_20992,South Sulawesi,partially_flooded,1.0,35.0,32.32,28.97,3.35,0.0,0.3395,0.6605,0.0,0.0,10822
+jakarta_13824_19456,Jakarta,partially_flooded,1.0,35.0,35.37,31.65,3.72,0.0,0.1711,0.8289,0.0,0.0,13580
+jakarta_04608_15872,Jakarta,non_flooded,1.0,35.0,48.64,48.67,-0.03,0.9893,0.0,0.0074,0.0032,0.0,122
+jakarta_12800_11776,Jakarta,non_flooded,1.0,35.0,36.25,35.86,0.39,0.9709,0.0291,0.0,0.0,0.0,0
+southsulawesi_10752_17920,South Sulawesi,non_flooded,1.0,35.0,34.66,32.51,2.15,0.0012,0.8697,0.129,0.0001,0.0,2114
+southsulawesi_07680_16896,South Sulawesi,non_flooded,1.0,35.0,35.95,48.33,-12.37,0.0,0.0,0.0,1.0,0.0,0
+southsulawesi_16384_23552,South Sulawesi,non_flooded,1.0,35.0,33.55,42.86,-9.31,0.033,0.0615,0.0,0.9056,0.0,0
+jakarta_13824_11264,Jakarta,non_flooded,1.0,35.0,37.01,36.3,0.71,0.9995,0.0002,0.0002,0.0,0.0,4
+southsulawesi_00512_08704,South Sulawesi,non_flooded,1.0,35.0,37.53,37.76,-0.23,1.0,0.0,0.0,0.0,0.0,0
+southsulawesi_04608_03072,South Sulawesi,non_flooded,1.0,35.0,41.38,38.82,2.56,0.7409,0.0,0.2591,0.0,0.0,4245
+jakarta_00512_00512,Jakarta,non_flooded,1.0,35.0,45.88,47.02,-1.13,0.826,0.0,0.0824,0.0916,0.0,1350
+jakarta_13824_09728,Jakarta,non_flooded,1.0,35.0,48.12,48.11,0.01,0.9362,0.0,0.0311,0.0327,0.0,509
+southsulawesi_15360_14336,South Sulawesi,non_flooded,1.0,35.0,38.42,46.68,-8.27,0.0041,0.0,0.0,0.9959,0.0,0
+southsulawesi_01536_15872,South Sulawesi,non_flooded,1.0,35.0,35.48,48.05,-12.56,0.0,0.0,0.0,1.0,0.0,0
+jakarta_03584_14336,Jakarta,non_flooded,1.0,35.0,47.62,48.13,-0.51,0.9841,0.0,0.0012,0.0146,0.0,20
+southsulawesi_03584_15360,South Sulawesi,non_flooded,1.0,35.0,35.68,46.29,-10.61,0.0316,0.1674,0.0018,0.7991,0.0,30
+jakarta_08192_14848,Jakarta,non_flooded,1.0,35.0,47.05,47.85,-0.8,0.9312,0.0,0.0118,0.057,0.0,193
+jakarta_07680_20992,Jakarta,non_flooded,1.0,35.0,31.54,31.57,-0.03,0.0,1.0,0.0,0.0,0.0,0
+jakarta_05120_04096,Jakarta,non_flooded,1.0,35.0,49.66,50.28,-0.62,0.9171,0.0,0.0064,0.0765,0.0,105
+jakarta_02048_23552,Jakarta,non_flooded,1.0,35.0,34.08,33.92,0.16,0.0074,0.9926,0.0,0.0,0.0,0
+jakarta_03072_20992,Jakarta,non_flooded,1.0,35.0,34.28,36.17,-1.89,0.2678,0.3571,0.0,0.3752,0.0,0
+jakarta_08704_00512,Jakarta,non_flooded,1.0,35.0,49.62,50.27,-0.65,0.6598,0.0,0.0932,0.247,0.0,1527
+southsulawesi_10752_05120,South Sulawesi,non_flooded,1.0,35.0,40.71,49.44,-8.73,0.0097,0.0,0.0,0.9903,0.0,0
+jakarta_13312_03072,Jakarta,non_flooded,1.0,35.0,49.61,49.46,0.15,0.8189,0.0,0.1251,0.056,0.0,2049
+southsulawesi_00512_07168,South Sulawesi,non_flooded,1.0,35.0,37.72,37.32,0.4,0.896,0.0057,0.0983,0.0,0.0,1610
+jakarta_11776_08192,Jakarta,non_flooded,1.0,35.0,48.24,48.46,-0.21,0.7842,0.0,0.0746,0.1412,0.0,1223
+jakarta_11264_02560,Jakarta,non_flooded,1.0,35.0,50.15,49.46,0.69,0.7496,0.0,0.1754,0.075,0.0,2874
+southsulawesi_10240_24576,South Sulawesi,non_flooded,1.0,35.0,33.41,34.58,-1.17,0.1272,0.8724,0.0,0.0004,0.0,0
+jakarta_10240_07168,Jakarta,non_flooded,1.0,35.0,48.5,48.55,-0.05,0.9381,0.0,0.0207,0.0412,0.0,339
+jakarta_00512_01024,Jakarta,non_flooded,1.0,35.0,46.1,45.86,0.24,0.9169,0.0,0.0441,0.039,0.0,723
+jakarta_00512_01536,Jakarta,non_flooded,1.0,35.0,45.1,45.54,-0.43,0.8965,0.0,0.0307,0.0728,0.0,503
+southsulawesi_06144_12288,South Sulawesi,non_flooded,1.0,35.0,37.29,34.85,2.44,0.3417,0.5311,0.1273,0.0,0.0,2085
+southsulawesi_09728_05120,South Sulawesi,non_flooded,1.0,35.0,41.26,48.75,-7.49,0.0,0.0,0.0,1.0,0.0,0
+southsulawesi_01024_17408,South Sulawesi,non_flooded,1.0,35.0,34.72,47.53,-12.8,0.0,0.0,0.0,1.0,0.0,0
+southsulawesi_10752_15360,South Sulawesi,non_flooded,1.0,35.0,36.49,47.04,-10.54,0.0,0.0,0.0,1.0,0.0,0
+southsulawesi_00512_09216,South Sulawesi,non_flooded,1.0,35.0,37.01,37.77,-0.76,1.0,0.0,0.0,0.0,0.0,0
+southsulawesi_12800_20992,South Sulawesi,non_flooded,1.0,35.0,33.64,32.3,1.34,0.0,0.9976,0.0024,0.0,0.0,39
+jakarta_08704_10752,Jakarta,non_flooded,1.0,35.0,47.83,48.9,-1.06,0.5333,0.0,0.1708,0.2958,0.0,2799
+southsulawesi_00512_07680,South Sulawesi,non_flooded,1.0,35.0,38.16,37.22,0.94,1.0,0.0,0.0,0.0,0.0,0
+jakarta_01024_12288,Jakarta,non_flooded,1.0,35.0,41.28,44.49,-3.21,0.3228,0.0,0.1156,0.5616,0.0,1894
+southsulawesi_00512_08192,South Sulawesi,non_flooded,1.0,35.0,38.08,37.71,0.37,1.0,0.0,0.0,0.0,0.0,0
+southsulawesi_04096_14336,South Sulawesi,non_flooded,1.0,35.0,36.02,35.04,0.98,0.4825,0.3641,0.1171,0.0363,0.0,1918

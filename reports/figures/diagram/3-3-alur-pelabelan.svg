@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="860" viewBox="0 0 1400 860">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M528 30 L872 30 C876.418 30 880 33.582 880 38 L880 102 C880 106.418 876.418 110 872 110 L528 110 C523.582 110 520 106.418 520 102 L520 38 C520 33.582 523.582 30 528 30 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 532 55.42)" x="168" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="168" y="12.067">ΔVV = VV_sebelum − VV_sesudah</tspan></text>
+    <line x1="700" y1="110" x2="700" y2="128" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="700,147.8 691.426,132.95 708.574,132.95" fill="#374151"/>
+    <polygon points="700,100 785,200 700,300 615,200" fill="#e08a1e"/>
+    <text transform="matrix(1 0 0 1 650 182)" x="62" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="62" y="12.067">ΔVV &gt; 3 dB?</tspan></text>
+    <line x1="600" y1="200" x2="412" y2="200" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="412,200 426.85,191.426 426.85,208.574" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 442 188.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">tidak</tspan></text>
+    <path d="M68 160 L402 160 C406.418 160 410 163.582 410 168 L410 232 C410 236.418 406.418 240 402 240 L68 240 C63.582 240 60 236.418 60 232 L60 168 C60 163.582 63.582 160 68 160 Z" fill="#e5e7eb" stroke="#374151" stroke-width="1.2" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 72 186.08)" x="163" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#111827" text-anchor="middle"><tspan x="163" y="11.139">non_flooded — lahan tidak berubah</tspan></text>
+    <line x1="700" y1="300" x2="700" y2="358" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="700,377.8 691.426,362.95 708.574,362.95" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 728 317.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">ya</tspan></text>
+    <path d="M548 360 L852 360 C856.418 360 860 363.582 860 368 L860 422 C860 426.418 856.418 430 852 430 L548 430 C543.582 430 540 426.418 540 422 L540 368 C540 363.582 543.582 360 548 360 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 552 379.76)" x="148" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="148" y="12.995">Kandidat genangan baru</tspan></text>
+    <line x1="700" y1="430" x2="700" y2="448" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="700,467.8 691.426,452.95 708.574,452.95" fill="#374151"/>
+    <polygon points="700,425 789.25,530 700,635 610.75,530" fill="#e08a1e"/>
+    <text transform="matrix(1 0 0 1 646.9 511.1)" x="65.1" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle"><tspan x="65.1" y="11.139">VV_sesudah &lt;</tspan><tspan x="65.1" y="25.539">ambang Otsu?</tspan></text>
+    <line x1="805" y1="530" x2="955" y2="530" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="955,530 940.15,538.574 940.15,521.426" fill="#374151"/>
+    <path d="M963 490 L1292 490 C1296.418 490 1300 493.582 1300 498 L1300 562 C1300 566.418 1296.418 570 1292 570 L963 570 C958.582 570 955 566.418 955 562 L955 498 C955 493.582 958.582 490 963 490 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 967 513.44)" x="160.5" y="14.852" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle"><tspan x="160.5" y="14.852">flooded</tspan></text>
+    <text transform="matrix(1 0 0 1 842 512.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">ya</tspan></text>
+    <line x1="595" y1="530" x2="445" y2="530" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="445,530 459.85,521.426 459.85,538.574" fill="#374151"/>
+    <path d="M108 490 L437 490 C441.418 490 445 493.582 445 498 L445 562 C445 566.418 441.418 570 437 570 L108 570 C103.582 570 100 566.418 100 562 L100 498 C100 493.582 103.582 490 108 490 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 112 514.1)" x="160.5" y="13.923" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle"><tspan x="160.5" y="13.923">partially_flooded</tspan></text>
+    <text transform="matrix(1 0 0 1 462 512.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">tidak</tspan></text>
+    <text transform="matrix(1 0 0 1 72 652.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">Nilai ambang air (Otsu) bukan konstanta: dihitung per scene dari histogram VV sesudah. Contoh pada manifest: water_threshold_db = 49,4 dB (patch dmk_06912_14208). Ambang ΔVV tetap 3</tspan><tspan x="0" y="25.539">dB untuk semua patch.</tspan></text>
+    <text transform="matrix(1 0 0 1 72 732.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">Kelas pada manifest: flooded (ΔVV &gt; 3 dB dan VV_sesudah di bawah ambang air), partially_flooded (ΔVV &gt; 3 dB tetapi VV_sesudah masih di atas ambang), non_flooded (ΔVV ≤ 3 dB).</tspan></text>
+  </g>
+</svg>

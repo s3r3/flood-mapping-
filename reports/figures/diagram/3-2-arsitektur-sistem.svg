@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="900" viewBox="0 0 1500 900">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M68 60 L262 60 C266.418 60 270 63.582 270 68 L270 212 C270 216.418 266.418 220 262 220 L68 220 C63.582 220 60 216.418 60 212 L60 68 C60 63.582 63.582 60 68 60 Z" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 72 115.52)" x="93" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="93" y="12.995">Lapisan</tspan><tspan x="93" y="29.795">sumber data</tspan></text>
+    <path d="M308 60 L877 60 C881.418 60 885 63.582 885 68 L885 212 C885 216.418 881.418 220 877 220 L308 220 C303.582 220 300 216.418 300 212 L300 68 C300 63.582 303.582 60 308 60 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 312 125.42)" x="280.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="280.5" y="12.067">CDSE Sentinel-1 GRDH (VV/VH)</tspan></text>
+    <path d="M913 60 L1482 60 C1486.418 60 1490 63.582 1490 68 L1490 212 C1490 216.418 1486.418 220 1482 220 L913 220 C908.582 220 905 216.418 905 212 L905 68 C905 63.582 908.582 60 913 60 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 917 125.42)" x="280.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="280.5" y="12.067">ESRI World Imagery (basemap)</tspan></text>
+    <path d="M68 270 L262 270 C266.418 270 270 273.582 270 278 L270 422 C270 426.418 266.418 430 262 430 L68 430 C63.582 430 60 426.418 60 422 L60 278 C60 273.582 63.582 270 68 270 Z" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 72 325.52)" x="93" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="93" y="12.995">Lapisan</tspan><tspan x="93" y="29.795">pemrosesan</tspan></text>
+    <path d="M308 270 L675 270 C679.418 270 683 273.582 683 278 L683 422 C683 426.418 679.418 430 675 430 L308 430 C303.582 430 300 426.418 300 422 L300 278 C300 273.582 303.582 270 308 270 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 312 335.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">rasterio: DN² → dB</tspan></text>
+    <path d="M711 270 L1078 270 C1082.418 270 1086 273.582 1086 278 L1086 422 C1086 426.418 1082.418 430 1078 430 L711 430 C706.582 430 703 426.418 703 422 L703 278 C703 273.582 706.582 270 711 270 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 715 335.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">Filter Lee 7×7</tspan></text>
+    <path d="M1114 270 L1481 270 C1485.418 270 1489 273.582 1489 278 L1489 422 C1489 426.418 1485.418 430 1481 430 L1114 430 C1109.582 430 1106 426.418 1106 422 L1106 278 C1106 273.582 1109.582 270 1114 270 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 1118 335.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">Median 3×3 + patch 256 px</tspan></text>
+    <path d="M68 480 L262 480 C266.418 480 270 483.582 270 488 L270 632 C270 636.418 266.418 640 262 640 L68 640 C63.582 640 60 636.418 60 632 L60 488 C60 483.582 63.582 480 68 480 Z" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 72 535.52)" x="93" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="93" y="12.995">Lapisan</tspan><tspan x="93" y="29.795">penyimpanan</tspan></text>
+    <path d="M308 480 L675 480 C679.418 480 683 483.582 683 488 L683 632 C683 636.418 679.418 640 675 640 L308 640 C303.582 640 300 636.418 300 632 L300 488 C300 483.582 303.582 480 308 480 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 312 545.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">satelit/ (5 lane × 100 PNG)</tspan></text>
+    <path d="M711 480 L1078 480 C1082.418 480 1086 483.582 1086 488 L1086 632 C1086 636.418 1082.418 640 1078 640 L711 640 C706.582 640 703 636.418 703 632 L703 488 C703 483.582 706.582 480 711 480 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 715 545.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">manifest.csv</tspan></text>
+    <path d="M1114 480 L1481 480 C1485.418 480 1489 483.582 1489 488 L1489 632 C1489 636.418 1485.418 640 1481 640 L1114 640 C1109.582 640 1106 636.418 1106 632 L1106 488 C1106 483.582 1109.582 480 1114 480 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 1118 545.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">split_manifest.csv</tspan></text>
+    <path d="M68 690 L262 690 C266.418 690 270 693.582 270 698 L270 842 C270 846.418 266.418 850 262 850 L68 850 C63.582 850 60 846.418 60 842 L60 698 C60 693.582 63.582 690 68 690 Z" fill="#374151"/>
+    <text transform="matrix(1 0 0 1 72 745.52)" x="93" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="93" y="12.995">Lapisan</tspan><tspan x="93" y="29.795">keluaran</tspan></text>
+    <path d="M308 690 L675 690 C679.418 690 683 693.582 683 698 L683 842 C683 846.418 679.418 850 675 850 L308 850 C303.582 850 300 846.418 300 842 L300 698 C300 693.582 303.582 690 308 690 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 312 755.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">100 patch siap latih</tspan></text>
+    <path d="M711 690 L1078 690 C1082.418 690 1086 693.582 1086 698 L1086 842 C1086 846.418 1082.418 850 1078 850 L711 850 C706.582 850 703 846.418 703 842 L703 698 C703 693.582 706.582 690 711 690 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 715 755.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">Contact sheet + legenda</tspan></text>
+    <path d="M1114 690 L1481 690 C1485.418 690 1489 693.582 1489 698 L1489 842 C1489 846.418 1485.418 850 1481 850 L1114 850 C1109.582 850 1106 846.418 1106 842 L1106 698 C1106 693.582 1109.582 690 1114 690 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 1118 755.42)" x="179.5" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="179.5" y="12.067">Gambar &amp; tabel laporan</tspan></text>
+    <line x1="860" y1="220" x2="860" y2="270" fill="none" stroke="#374151" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="860,289.8 851.426,274.95 868.574,274.95" fill="#374151"/>
+    <line x1="860" y1="430" x2="860" y2="480" fill="none" stroke="#374151" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="860,499.8 851.426,484.95 868.574,484.95" fill="#374151"/>
+    <line x1="860" y1="640" x2="860" y2="690" fill="none" stroke="#374151" stroke-width="1.8" stroke-miterlimit="10"/>
+    <polygon points="860,709.8 851.426,694.95 868.574,694.95" fill="#374151"/>
+  </g>
+</svg>

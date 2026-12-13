@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="700" viewBox="0 0 1400 700">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M78 60 L362 60 C366.418 60 370 63.582 370 68 L370 132 C370 136.418 366.418 140 362 140 L78 140 C73.582 140 70 136.418 70 132 L70 68 C70 63.582 73.582 60 78 60 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 82 83.44)" x="138" y="14.852" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle"><tspan x="138" y="14.852">Satelit Sentinel-1A</tspan></text>
+    <line x1="220" y1="140" x2="220" y2="215" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="220,234.8 211.426,219.95 228.574,219.95" fill="#374151"/>
+    <path d="M78 220 L362 220 C366.418 220 370 223.582 370 228 L370 292 C370 296.418 366.418 300 362 300 L78 300 C73.582 300 70 296.418 70 292 L70 228 C70 223.582 73.582 220 78 220 Z" fill="#1f6feb"/>
+    <text transform="matrix(1 0 0 1 82 243.44)" x="138" y="14.852" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle"><tspan x="138" y="14.852">Antena SAR side-looking</tspan></text>
+    <line x1="400" y1="310" x2="746" y2="518" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="746,528.201 728.855,527.898 737.69,513.202" fill="#374151"/>
+    <rect x="70" y="520" width="680" height="70" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 82 539.1)" x="328" y="13.923" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle"><tspan x="328" y="13.923">Permukaan bumi (target)</tspan></text>
+    <line x1="370" y1="262" x2="772" y2="285" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="772,286.131 756.685,293.842 757.664,276.723" fill="#374151"/>
+    <line x1="370" y1="292" x2="772" y2="405" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="772,410.358 755.384,414.593 760.024,398.086" fill="#374151"/>
+    <path d="M788 240 L1312 240 C1316.418 240 1320 243.582 1320 248 L1320 322 C1320 326.418 1316.418 330 1312 330 L788 330 C783.582 330 780 326.418 780 322 L780 248 C780 243.582 783.582 240 788 240 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 792 260.52)" x="258" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="258" y="12.995">Polarisasi VV — permukaan padat/kasar</tspan><tspan x="258" y="29.795">→ nilai backscatter terang</tspan></text>
+    <path d="M788 360 L1312 360 C1316.418 360 1320 363.582 1320 368 L1320 442 C1320 446.418 1316.418 450 1312 450 L788 450 C783.582 450 780 446.418 780 442 L780 368 C780 363.582 783.582 360 788 360 Z" fill="#2e7d32"/>
+    <text transform="matrix(1 0 0 1 792 380.52)" x="258" y="12.995" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle"><tspan x="258" y="12.995">Polarisasi VH — vegetasi/volume</tspan><tspan x="258" y="29.795">→ nilai backscatter gelap</tspan></text>
+    <line x1="1050" y1="450" x2="1050" y2="478" fill="none" stroke="#374151" stroke-width="1.6" stroke-miterlimit="10"/>
+    <polygon points="1050,497.8 1041.426,482.95 1058.574,482.95" fill="#374151"/>
+    <path d="M788 480 L1312 480 C1316.418 480 1320 483.582 1320 488 L1320 552 C1320 556.418 1316.418 560 1312 560 L788 560 C783.582 560 780 556.418 780 552 L780 488 C780 483.582 783.582 480 788 480 Z" fill="#e08a1e"/>
+    <text transform="matrix(1 0 0 1 792 505.42)" x="258" y="12.067" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle"><tspan x="258" y="12.067">Nilai DN → konversi DN² lalu dinyatakan dalam dB</tspan></text>
+    <text transform="matrix(1 0 0 1 892 162.08)" x="0" y="11.139" xml:space="preserve" font-family="&apos;DejaVu Sans&apos;, sans-serif" font-size="12" fill="#6b7280"><tspan x="0" y="11.139">arah orbit &amp; iluminasi sensor (side-looking, ~30° dari horizontal)</tspan></text>
+    <line x1="760" y1="190" x2="560" y2="400" fill="none" stroke="#374151" stroke-width="1.2" stroke-miterlimit="10" stroke-dasharray="4 3"/>
+    <polygon points="560,414.338 564.033,397.672 576.45,409.497" fill="#374151"/>
+  </g>
+</svg>

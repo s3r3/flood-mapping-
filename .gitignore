@@ -1,0 +1,27 @@
+# Virtualenv, rahasia, dan sisa salinan
+.venv/
+.env
+FLood-Mapping/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data mentah dan hasil olahan besar.
+# GitHub menolak berkas > 100 MB; data/ berisi 32 berkas 40 MB-2 GB (56 GB total).
+# Yang tetap ikut: data/metadata/*.csv (6 MB) untuk reproduksi.
+data/raw/
+data/processed/
+data/patches/
+data/previews/
+
+# Frontend: dibangun ulang oleh Vercel saat deploy
+sibanjirsat/frontend/node_modules/
+sibanjirsat/frontend/dist/
+*.tsbuildinfo
+
+# Berkas cadangan editor
+*~
+
+# Dokumen laporan hasil generate (dibangun ulang oleh scripts/build_bab4_docx.py)
+BAB*.docx

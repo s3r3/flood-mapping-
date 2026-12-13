@@ -1,0 +1,27 @@
+sequenceDiagram
+  autonumber
+  actor P as Pengguna
+  participant R as React UI
+  participant A as FastAPI
+  participant C as manifest.csv
+  participant S as Aset statis
+
+  Note over P,S: Alur 1 - filter patch
+
+  P->>R: Pilih wilayah dan filter
+  R->>A: GET /api/patches?region=&class=&q=
+  A->>C: Baca baris manifest
+  C-->>A: Data patch
+  A->>S: Ambil referensi citra
+  S-->>A: URL before / after / change
+  A-->>R: JSON patch dan URL citra
+  R-->>P: Tampilkan peta dan galeri
+
+  Note over P,S: Alur 2 - ekspor
+
+  P->>R: Pilih ekspor CSV
+  R->>A: GET /api/export?region=&format=csv
+  A->>C: Baca data wilayah
+  C-->>A: Data patch
+  A-->>R: Berkas CSV
+  R-->>P: Unduh CSV
